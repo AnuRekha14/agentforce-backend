@@ -1,0 +1,8 @@
+{
+  "e": "AQAB",
+  "kty": "RSA",
+  "n": "y3aC7lQfkNAJo-LpE60UUvhYLTUTNUfPyiBEokqnQ2inQhT1IEIaZ0w5W_RPG4F1FJX8ZbECazbyVyeQudD6td0kQrTTGT_rl529VwgQN0taZGdg2l2lOM6YWk3MQsgrp24N91J-e6stBkq9ZxIuO7KDOmhgoQc5HpmRlgZqtaTQc4r8Jc8RojGg1bWyNO_okeoQlpvWw7iRz9dKDzTEjDvRerZafWEUFmP3j5ik6O28s82Wo9yADbDZ73xh0WeuxzjnKKzYbQ6HChYCyXaYuBbexsF3F-LdeuZO3Pfje1TRspg2kyulEdW_3MMerQ9hdUVC1oNypDwDb3BySPMOTQ",
+  "alg": "RS256",
+  "use": "sig",
+  "kid": "WebAppKey1"
+}
